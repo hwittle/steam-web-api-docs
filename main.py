@@ -23,7 +23,7 @@ def define_env(env):
         base = "../" * env.page.url.count("/")  # relative path to site root
 
         auth_labels = {"api_key": "API key"}
-        privacy_labels = {"public_or_owner": "Depends on profile privacy"}
+        privacy_labels = {"public": "Public", "public_or_owner": "Depends on profile privacy", "private": "Private"}
 
         auth = meta.get("auth")
         privacy = meta.get("privacy")
