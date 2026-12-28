@@ -3,7 +3,7 @@ title: GetCommunityBadgeProgress
 description: Returns a list of quests a specfied community badge needs to earn it.
 interface: IPlayerService
 method: GetCommunityBadgeProgress
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - privacy-dependent
 ---
 
-# GetCommunityBadgeProgress <span class="p_version">`v0001`</span>
+# GetCommunityBadgeProgress <span class="p_version">`v1`</span>
 
 Returns a list of quests a specfied community badge needs to earn it. What comes back depends on the targeted account's privacy settings in relation to your Steam account.
 
@@ -24,7 +24,7 @@ Returns a list of quests a specfied community badge needs to earn it. What comes
 ## Request
 
 ```
-GET https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v0001/
+GET https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v1/
 ```
 {{ service_note() }}
 
@@ -58,12 +58,12 @@ GET https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v0001/
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561198037297238, "badgeid": 2}
+    https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561198037297238, "badgeid": 2}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561198037297238%2C%20%22badgeid%22%3A%202%7D
+    https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561198037297238%2C%20%22badgeid%22%3A%202%7D
     ```
 
 </div>

@@ -3,7 +3,7 @@ title: GetPlayerSummaries
 description: Returns profile details for one or more Steam accounts, such as display name, avatars, and online status.
 interface: ISteamUser
 method: GetPlayerSummaries
-version: v0002
+version: v2
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - privacy-dependent
 ---
 
-# GetPlayerSummaries <span class="p_version">`v0002`</span>
+# GetPlayerSummaries <span class="p_version">`v2`</span>
 
 Returns profile details for one or more Steam accounts, such as display name, avatars, online status, and the game being played. Which fields come back depends on the account's privacy settings.
 
@@ -24,7 +24,7 @@ Returns profile details for one or more Steam accounts, such as display name, av
 ## Request
 
 ```
-GET https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v0002/
+GET https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/
 ```
 
 <div class="ref-grid" markdown>
@@ -43,8 +43,6 @@ GET https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v0002/
 
 {{ param("steamids", "string", "Comma-separated list of 64-bit Steam IDs to look up. Up to 100 IDs per request.", required=True) }}
 
-<!-- VERIFY: confirm the 100 ID limit and what happens with an unknown ID. -->
-
 </div>
 
 <div markdown>
@@ -53,12 +51,12 @@ GET https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v0002/
 
 === "One account"
     ```
-    https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v0002/?key=YOUR_API_KEY&format=json&steamids=76561199101839601
+    https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/?key=YOUR_API_KEY&format=json&steamids=76561199101839601
     ```
 
 === "Several accounts"
     ```
-    https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v0002/?key=YOUR_API_KEY&format=json&steamids=76561199101839601,76561198881233167,76561198377784106
+    https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/?key=YOUR_API_KEY&format=json&steamids=76561199101839601,76561198881233167,76561198377784106
     ```
 
 </div>
@@ -104,8 +102,6 @@ Which fields come back depends on the account's profile visibility. If the profi
 {{ param_bullet("gameextrainfo", "string", "Name of the game being played. Can also be the name of a non-Steam game added as a shortcut. Also requires the account to be in a game.") }}
 {{ param_bullet("gameserverip", "string", "IP address and port of the game server, for games that use Steam matchmaking. Otherwise `0.0.0.0`.") }}
 {{ param_bullet("lobbysteamid", "string", "An ID that appeared while the account was in a game lobby. Valve does not document this field.") }}
-
-<!-- VERIFY: types and presence of gameserverip, locstatecode, loccityid, cityid, lastlogoff, and the values of personastateflags and commentpermission. -->
 
 </div>
 

@@ -3,7 +3,7 @@ title: GetSteamLevel
 description: Returns a Steam user's account level.
 interface: IPlayerService
 method: GetSteamLevel
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - public
 ---
 
-# GetSteamLevel <span class="p_version">`v0001`</span>
+# GetSteamLevel <span class="p_version">`v1`</span>
 
 Returns the level of a Steam user's account.
 
@@ -24,7 +24,7 @@ Returns the level of a Steam user's account.
 ## Request
 
 ```
-GET https://api.steampowered.com/IPlayerService/GetSteamLevel/v0001/
+GET https://api.steampowered.com/IPlayerService/GetSteamLevel/v1/
 ```
 {{ service_note() }}
 
@@ -52,12 +52,12 @@ GET https://api.steampowered.com/IPlayerService/GetSteamLevel/v0001/
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetSteamLevel/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
+    https://api.steampowered.com/IPlayerService/GetSteamLevel/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetSteamLevel/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
+    https://api.steampowered.com/IPlayerService/GetSteamLevel/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
     ```
 
 </div>
