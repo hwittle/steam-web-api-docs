@@ -3,7 +3,7 @@ title: GetBadges
 description: Returns a list of badges obtained from a Steam account.
 interface: IPlayerService
 method: GetBadges
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - public
 ---
 
-# GetOwnedGames <span class="p_version">`v0001`</span>
+# GetBadges <span class="p_version">`v1`</span>
 
 Returns a list of badges obtained from a Steam account, account's current xp, level, xp needed to level up, and current number of xp, regardless of privacy.
 
@@ -24,7 +24,7 @@ Returns a list of badges obtained from a Steam account, account's current xp, le
 ## Request
 
 ```
-GET https://api.steampowered.com/IPlayerService/GetBadges/v0001/
+GET https://api.steampowered.com/IPlayerService/GetBadges/v1/
 ```
 {{ service_note() }}
 
@@ -52,12 +52,12 @@ GET https://api.steampowered.com/IPlayerService/GetBadges/v0001/
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetBadges/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
+    https://api.steampowered.com/IPlayerService/GetBadges/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetBadges/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
+    https://api.steampowered.com/IPlayerService/GetBadges/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
     ```
 
 </div>

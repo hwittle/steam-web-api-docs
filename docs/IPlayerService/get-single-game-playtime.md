@@ -3,7 +3,7 @@ title: GetSingleGamePlaytime
 description: Returns a Steam user's playtime for a specified game, however only developers and publishers with a WebAPI key related to the game can retreive results.
 interface: IPlayerService
 method: GetSingleGamePlaytime
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -16,16 +16,18 @@ tags:
   - publisher-dependent
 ---
 
-# GetSingleGamePlaytime <span class="p_version">`v0001`</span>
+# GetSingleGamePlaytime <span class="p_version">`v1`</span>
 
-Returns information about a Steam user's playtime for a specified game, however only developers and publishers with a WebAPI key related to the game can retreive results.
+Returns information about a Steam user's playtime for a specified game.
+
+{{ publisher_key_note() }}
 
 {{ glance() }}
 
 ## Request
 
 ```
-GET https://api.steampowered.com/IPlayerService/GetSingleGamePlaytime/v0001/
+GET https://partner.steam-api.com/IPlayerService/GetSingleGamePlaytime/v1/
 ```
 {{ service_note() }}
 
@@ -53,35 +55,23 @@ GET https://api.steampowered.com/IPlayerService/GetSingleGamePlaytime/v0001/
 
 <div markdown>
 
-### Example Request
+### Example Request (Template)
 
-!!! warning "Authorization"
-    Only WebAPI keys associated with the `appid` can access and retrieve information. Otherwise, a forbidden request is returned.
+=== "Readable"
+    ```
+    https://partner.steam-api.com/IPlayerService/GetSingleGamePlaytime/v1/?key=YOUR_PUBLISHER_API_KEY&input_json={"steamid":"STEAM_ID","appid":"APP_ID"}
+    ```
+
+=== "URL-encoded"
+    ```
+    https://partner.steam-api.com/IPlayerService/GetSingleGamePlaytime/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%22STEAM_ID%22%2C%22appid%22%3A%22APP_ID%22%7D
+    ```
 
 </div>
 
+
 </div>
-
-<div class="ref-grid" markdown>
-
-<div markdown>
 
 ### Response
 
-Information of the Steam user's playtime is returned for the specified game.
-
-!!! note "Unverified"
-    Until this can be verified, this section will be a work in progress.
-
-</div>
-
-<div markdown>
-
-### Example Response
-
-!!! note "Unverified"
-    Until this can be verified, this section will be a work in progress.
-
-</div>
-
-</div>
+{{ not_documented_note() }}

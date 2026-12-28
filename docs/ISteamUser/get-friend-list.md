@@ -3,7 +3,7 @@ title: GetFriendList
 description: Returns the friends list of a Steam account, with the date each friendship began.
 interface: ISteamUser
 method: GetFriendList
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - privacy-dependent
 ---
 
-# GetFriendList <span class="p_version">`v0001`</span>
+# GetFriendList <span class="p_version">`v1`</span>
 
 Returns the friends of a Steam account, with the date each friendship began. The account's friends list must be visible to you, unless the API key belongs to the account you are asking about.
 
@@ -24,7 +24,7 @@ Returns the friends of a Steam account, with the date each friendship began. The
 ## Request
 
 ```
-GET https://api.steampowered.com/ISteamUser/GetFriendList/v0001/
+GET https://api.steampowered.com/ISteamUser/GetFriendList/v1/
 ```
 
 <div class="ref-grid" markdown>
@@ -57,13 +57,13 @@ GET https://api.steampowered.com/ISteamUser/GetFriendList/v0001/
 #### Minimal
 
 ```
-https://api.steampowered.com/ISteamUser/GetFriendList/v0001/?key=YOUR_API_KEY&format=json&steamid=76561199101839601
+https://api.steampowered.com/ISteamUser/GetFriendList/v1/?key=YOUR_API_KEY&format=json&steamid=76561199101839601
 ```
 
 #### Full
 
 ```
-https://api.steampowered.com/ISteamUser/GetFriendList/v0001/?key=YOUR_API_KEY&format=json&steamid=76561199101839601&relationship="friend"
+https://api.steampowered.com/ISteamUser/GetFriendList/v1/?key=YOUR_API_KEY&format=json&steamid=76561199101839601&relationship="friend"
 ```
 
 </div>

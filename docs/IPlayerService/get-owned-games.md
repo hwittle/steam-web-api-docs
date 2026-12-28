@@ -3,7 +3,7 @@ title: GetOwnedGames
 description: Returns the games a Steam account owns, with playtime for each game.
 interface: IPlayerService
 method: GetOwnedGames
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - privacy-dependent
 ---
 
-# GetOwnedGames <span class="p_version">`v0001`</span>
+# GetOwnedGames <span class="p_version">`v1`</span>
 
 Returns a list of games a Steam account owns. What comes back depends on the targeted account's privacy settings in relation to your Steam account.
 
@@ -24,7 +24,7 @@ Returns a list of games a Steam account owns. What comes back depends on the tar
 ## Request
 
 ```
-GET https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/
+GET https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/
 ```
 {{ service_note() }}
 
@@ -66,24 +66,24 @@ GET https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
+    https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
+    https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
     ```
 
 #### Full
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601, "include_appinfo":true, "include_played_free_games": true, "appids_filter":[4000, 21690, 22330]}
+    https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601, "include_appinfo":true, "include_played_free_games": true, "appids_filter":[4000, 21690, 22330]}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%2C%20%22include_appinfo%22%3Atrue%2C%20%22include_played_free_games%22%3A%20true%2C%20%22appids_filter%22%3A%5B4000%2C%2021690%2C%2022330%5D%7D
+    https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%2C%20%22include_appinfo%22%3Atrue%2C%20%22include_played_free_games%22%3A%20true%2C%20%22appids_filter%22%3A%5B4000%2C%2021690%2C%2022330%5D%7D
     ```
 
 </div>

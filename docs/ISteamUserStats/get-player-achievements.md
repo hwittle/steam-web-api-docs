@@ -3,7 +3,7 @@ title: GetPlayerAchievements
 description: Returns the achievements an account has unlocked, or not yet unlocked, in one game.
 interface: ISteamUserStats
 method: GetPlayerAchievements
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - privacy-dependent
 ---
 
-# GetPlayerAchievements <span class="p_version">`v0001`</span>
+# GetPlayerAchievements <span class="p_version">`v1`</span>
 
 Returns the achievements for one game on a Steam account, with the unlock time for each one that has been completed. The account's game details must be visible to you, unless the API key belongs to the account you are asking about.
 
@@ -24,7 +24,7 @@ Returns the achievements for one game on a Steam account, with the unlock time f
 ## Request
 
 ```
-GET https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v0001/
+GET https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v1/
 ```
 
 <div class="ref-grid" markdown>
@@ -60,13 +60,13 @@ GET https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v0001/
 #### Minimal
 
 ```
-https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v0001/?key=YOUR_API_KEY&format=json&steamids=76561199101839601&appid=1086940
+https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v1/?key=YOUR_API_KEY&format=json&steamids=76561199101839601&appid=1086940
 ```
 
 #### Full
 
 ```
-https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v0001/?key=YOUR_API_KEY&format=json&steamids=76561199101839601&appid=1086940&l=french
+https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v1/?key=YOUR_API_KEY&format=json&steamids=76561199101839601&appid=1086940&l=french
 ```
 
 </div>

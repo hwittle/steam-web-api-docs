@@ -3,7 +3,7 @@ title: GetRecentlyPlayedGames
 description: Returns the games a Steam account has played in the last two weeks, with playtime for each.
 interface: IPlayerService
 method: GetRecentlyPlayedGames
-version: v0001
+version: v1
 http_method: GET
 auth: api_key
 formats: [json, xml, vdf]
@@ -15,7 +15,7 @@ tags:
   - privacy-dependent
 ---
 
-# GetRecentlyPlayedGames <span class="p_version">`v0001`</span>
+# GetRecentlyPlayedGames <span class="p_version">`v1`</span>
 
 Returns the games an account has played in the last two weeks, with playtime for each. The account's data must be visible to you, unless the API key belongs to the account you are asking about.
 
@@ -24,7 +24,7 @@ Returns the games an account has played in the last two weeks, with playtime for
 ## Request
 
 ```
-GET https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v0001/
+GET https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v1/
 ```
 {{ service_note() }}
 
@@ -58,24 +58,24 @@ GET https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v0001/
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
+    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
+    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%7D
     ```
 
 #### Full
 
 === "Readable"
     ```
-    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v0001/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601, "count":3}
+    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v1/?key=YOUR_API_KEY&format=json&input_json={"steamid": 76561199101839601, "count":3}
     ```
 
 === "URL-encoded"
     ```
-    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v0001/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%2C%20%22count%22%3A3%7D
+    https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v1/?key=YOUR_API_KEY&format=json&input_json=%7B%22steamid%22%3A%2076561199101839601%2C%20%22count%22%3A3%7D
     ```
 
 </div>

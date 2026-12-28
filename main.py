@@ -22,8 +22,8 @@ def define_env(env):
         meta = env.page.meta
         base = "../" * env.page.url.count("/")  # relative path to site root
 
-        auth_labels = {"api_key": "API key"}
-        privacy_labels = {"public": "Public", "public_or_owner": "Depends on profile privacy", "private": "Private"}
+        auth_labels = {"api_key": "API key", "publisher_key": "Publisher API key"}
+        privacy_labels = {"public": "Public", "public_or_owner": "Depends on profile privacy", "private": "Private", "developer_or_publisher": "Developer or Publisher"}
 
         auth = meta.get("auth")
         privacy = meta.get("privacy")
@@ -47,12 +47,30 @@ def define_env(env):
         return f'\n<dl class="glance">{cells}</dl>\n\n{note}\n'
 
     @env.macro
+    def publisher_key_note():
+        return (
+            '!!! warning "Publisher API key required"\n'
+            '    This endpoint is served from `partner.steam-api.com` and requires '
+            'a publisher API key. The URL and arguments come from Valve\'s Steamworks '
+            'documentation and have not been tested.\n'
+        )
+
+    @env.macro
     def service_note():
         return (
-            '!!! note\n'
+            '!!! note "Parameters go in `input_json`"\n'
             '    This is a Service interface. Send the method\'s parameters in the '
             '`input_json` query parameter. The `key` and `format` parameters stay at '
             'the top level. See [Pass parameters](../index.md#pass-parameters).\n'
+        )
+
+    @env.macro
+    def not_documented_note(section="response"):
+        return (
+            '!!! info "Response not yet documented"\n'
+            f'    A real {section} could not be captured because this method '
+            'requires a publisher API key. Arguments come from Valve\'s '
+            'Steamworks documentation and have not been tested.\n'
         )
 
     @env.macro

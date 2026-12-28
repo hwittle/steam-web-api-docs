@@ -32,4 +32,4 @@ Where observed behavior differs from the Steamworks reference, the page says so 
 
 ## License
 
-[Your license choice]
+This project’s original code and documentation are licensed under the MIT License; see [LICENSE](https://github.com/hwittle/steam-web-api-docs/blob/main/LICENSE). Steam, Valve, Steam data, and third-party materials are not covered by this license.

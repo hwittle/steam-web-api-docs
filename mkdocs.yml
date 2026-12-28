@@ -34,6 +34,8 @@ theme:
 nav:
   - Home: index.md
   - Endpoints:
+    - IBroadcastService:
+      - IBroadcastService/post-game-data-frame.md
     - IPlayerService:
       - IPlayerService/get-badges.md
       - IPlayerService/get-community-badge-progress.md
