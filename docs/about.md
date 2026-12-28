@@ -4,7 +4,7 @@ This is an unofficial reference for the Steam Web API. It is not affiliated with
 
 ## Scope
 
-This documentation currently covers 5 endpoints across 3 interfaces. It documents the public host, `api.steampowered.com`. It does not cover `partner.steam-api.com`, which is used with publisher keys. The goal is to cover the full public API. For methods not listed here, see the [Steamworks Web API reference](https://partner.steamgames.com/doc/webapi).
+This documentation currently covers 10 endpoints across 4 interfaces. It documents the public host, `api.steampowered.com`. It has limited cover of `partner.steam-api.com`, which is used with publisher keys. The goal is to cover the full public API. For methods not listed here, see the [Steamworks Web API reference](https://partner.steamgames.com/doc/webapi).
 
 ## Sources
 
